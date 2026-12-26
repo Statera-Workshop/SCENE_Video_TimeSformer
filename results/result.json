@@ -1,0 +1,17 @@
+{
+ "name": "video_timesformer",
+ "group": "SCENE",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "not above the random-weight network, R2 not positive, or not repeatable",
+ "metric": "mean R2 (speed, yaw rate)",
+ "value": -2.3572,
+ "chance": -0.9659,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.006,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 15:16",
+ "notes": "TimeSformer-B, divided space-time attention (Bertasius et al. 2021), weights CC BY-NC 4.0; facebook/timesformer-base-finetuned-k400; 655 / 317 clips of 8 frames, step 2; R2 speed 0.184, yaw rate -4.898 (random weights 0.042, -1.974); seed 777"
+}
